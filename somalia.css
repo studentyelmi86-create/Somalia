@@ -1,0 +1,52 @@
+body{
+    background-color: lightblue;
+}
+img{
+    margin: 20px;
+}
+
+ul.topnav {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #f9fffe;
+  }
+  ul.topnav li a {
+    display: block;
+    color: #0da6cc;
+    padding: 14px 16px;
+    text-decoration: none;
+    margin: 10px;
+    justify-content: center;
+    box-shadow: 0px 1px 1px black;
+  }
+  
+  /* Change color on hover */
+  ul.topnav li a:hover {
+    background-color: #8eb32a;
+    color: black;
+  }
+
+  #somalia{
+    color:rgb(31, 31, 36);
+
+  }
+  #somalia2{
+    color:rgb(196, 20, 187);
+  }
+  #somalia3{
+    color:rgb(218, 148, 18);
+  }
+  #people{
+    max-width: 900px;
+    text-align: center;
+    margin: 40px auto;
+  }
+  #somalia5{
+    color: rgb(96, 206, 33);
+  }
+  #somalia4{
+    color: rgb(43, 70, 110);
+  }
+
